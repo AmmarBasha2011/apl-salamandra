@@ -3,7 +3,7 @@
  "package": "salamandra",
  "version": "1.0.0",
  "title": "مكتبة salamandra للغة APL",
- "description": "مكتبة salamandra للغة APL. كلمات عربية للغة APL تلف حزمة salamandra.",
+ "description": "تعديل القوائم الشبكية للدوائر بأسماء عربية: المكوّنات والنواقل.",
  "entry": "salamandra_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
